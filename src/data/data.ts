@@ -88,17 +88,6 @@ export const aboutData: AboutData = {
 
 export const projects: Project[] = [
   {
-    titleKey: "projects.list.project11.title",
-    descriptionShortKey: "projects.list.project11.descriptionShort",
-    descriptionKey: "projects.list.project11.description",
-    images: ["vioovr"],
-    type: "professional",
-    category: "web",
-    date: "05/2026 - 08/2026",
-    keywords: ['Symfony', 'PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
-    link: "https://vioovr.com",
-  },
-  {
     titleKey: "projects.list.project9.title",
     descriptionShortKey: "projects.list.project9.descriptionShort",
     descriptionKey: "projects.list.project9.description",
@@ -110,14 +99,27 @@ export const projects: Project[] = [
     link: "https://github.com/laureenbdev/cssbattle",
   },
   {
-    titleKey: "projects.list.project8.title",
-    descriptionShortKey: "projects.list.project8.descriptionShort",
-    descriptionKey: "projects.list.project8.description",
-    images: ["prolo2026", "prolo2026-2"],
+    titleKey: "projects.list.project12.title",
+    descriptionShortKey: "projects.list.project12.descriptionShort",
+    descriptionKey: "projects.list.project12.description",
+    images: ["prolo-vitrine", "prolo-vitrine-2", "prolo-vitrine-3"],
     type: "associative",
     category: "web",
-    date: "05/2026 - now",
-    keywords: ['CSS', 'Django'],
+    date: "05/2026 - 11/2026",
+    keywords: ['HTML', 'CSS', 'Hugo'],
+    link: "https://prologin.org/",
+    codeLink: "https://gitlab.com/prologin/asso/site",
+  },
+  {
+    titleKey: "projects.list.project11.title",
+    descriptionShortKey: "projects.list.project11.descriptionShort",
+    descriptionKey: "projects.list.project11.description",
+    images: ["vioovr", "vioovr-2"],
+    type: "professional",
+    category: "web",
+    date: "05/2026 - 08/2026",
+    keywords: ['Symfony', 'PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
+    link: "https://vioovr.com",
   },
   {
     titleKey: "projects.list.project10.title",
@@ -129,6 +131,16 @@ export const projects: Project[] = [
     date: "11/2025 - 08/2026",
     keywords: ['React', 'TypeScript', 'SCSS'],
     codeLink: "https://github.com/laureenbdev/laureenbdev.github.io",
+  },
+  {
+    titleKey: "projects.list.project8.title",
+    descriptionShortKey: "projects.list.project8.descriptionShort",
+    descriptionKey: "projects.list.project8.description",
+    images: ["prolo2026", "prolo2026-2"],
+    type: "associative",
+    category: "web",
+    date: "05/2026",
+    keywords: ['CSS', 'Django'],
   },
   {
     titleKey: "projects.list.project1.title",
@@ -236,19 +248,19 @@ export const skillsData: Skill[] = [
 
 export const experienceData: Experience[] = [
   {
-    id: "2",
-    type: "work",
-    titleKey: "experience.list.exp2.title",
-    companyKey: "experience.list.exp2.company",
-    startDateKey: "experience.list.exp2.startDate",
-    endDateKey: "experience.list.exp2.endDate",
+    id: "7",
+    type: "association",
+    titleKey: "experience.list.exp7.title",
+    companyKey: "experience.list.exp7.company",
+    startDateKey: "experience.list.exp7.startDate",
+    endDateKey: "experience.list.exp7.endDate",
     descriptionKeys: [
-      "experience.list.exp2.description.1",
-      "experience.list.exp2.description.2",
-      "experience.list.exp2.description.3"
+      "experience.list.exp7.description.1",
+      "experience.list.exp7.description.2",
+      "experience.list.exp7.description.3"
     ],
-    technologies: ["PHP", "JavaScript", "CSS", "SCSS", "HTML", "MySQL", "Moodle", "jQuery"],
-    image: "/img/exp/eticeo.png"
+    technologies: ["HTML", "CSS", "Django", "Hugo"],
+    image: "/img/exp/prologin.webp"
   },
   {
     id: "1",
@@ -265,19 +277,19 @@ export const experienceData: Experience[] = [
     image: "/img/exp/iut2.png"
   },
   {
-    id: "7",
-    type: "association",
-    titleKey: "experience.list.exp7.title",
-    companyKey: "experience.list.exp7.company",
-    startDateKey: "experience.list.exp7.startDate",
-    endDateKey: "experience.list.exp7.endDate",
+    id: "2",
+    type: "work",
+    titleKey: "experience.list.exp2.title",
+    companyKey: "experience.list.exp2.company",
+    startDateKey: "experience.list.exp2.startDate",
+    endDateKey: "experience.list.exp2.endDate",
     descriptionKeys: [
-      "experience.list.exp7.description.1",
-      "experience.list.exp7.description.2",
-      "experience.list.exp7.description.3"
+      "experience.list.exp2.description.1",
+      "experience.list.exp2.description.2",
+      "experience.list.exp2.description.3"
     ],
-    technologies: ["HTML", "CSS", "Django", "Hugo"],
-    image: "/img/exp/prologin.webp"
+    technologies: ["PHP", "JavaScript", "CSS", "SCSS", "HTML", "MySQL", "Moodle", "jQuery"],
+    image: "/img/exp/eticeo.png"
   },
   {
     id: "3",

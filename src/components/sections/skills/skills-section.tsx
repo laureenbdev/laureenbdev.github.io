@@ -32,14 +32,20 @@ const SkillsSection: React.FC<SkillsSectionProps> = ({ sectionRef, onSkillFilter
                         >
                             <h3 className="skill-category-title">{t(skill.categoryKey)}</h3>
                             <div className="skill-items">
-                                {skill.items.map((item, itemIndex) => {
+                                {[...skill.items]
+                                    .sort((a, b) => {
+                                        const aLinked = resolveSkillToProjectTech(a) !== null ? 0 : 1;
+                                        const bLinked = resolveSkillToProjectTech(b) !== null ? 0 : 1;
+                                        return aLinked - bLinked;
+                                    })
+                                    .map((item) => {
                                     const label = t(`skills.items.${item}`, { defaultValue: item });
                                     const projectTech = resolveSkillToProjectTech(item);
                                     const canFilter = projectTech !== null && onSkillFilter !== undefined;
 
                                     if (!canFilter || projectTech === null || !onSkillFilter) {
                                         return (
-                                            <span key={itemIndex} className="skill-item">
+                                            <span key={item} className="skill-item">
                                                 {label}
                                             </span>
                                         );
@@ -47,7 +53,7 @@ const SkillsSection: React.FC<SkillsSectionProps> = ({ sectionRef, onSkillFilter
 
                                     return (
                                         <button
-                                            key={itemIndex}
+                                            key={item}
                                             type="button"
                                             className="skill-item skill-item--link tooltip-anchor"
                                             onClick={() => onSkillFilter(projectTech)}

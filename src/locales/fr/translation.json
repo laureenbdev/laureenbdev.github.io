@@ -108,7 +108,12 @@
       "project11": {
         "title": "Vioovr - Plateforme de gestion et de présentation de cas cliniques",
         "descriptionShort": "",
-        "description": "Dans le cadre de mon travail dans l'entreprise Eticeo, j'ai eu l'occasion de participer au développement de l'application <b>Vioovr</b>. Il s'agit d'une <b>plateforme web</b> dédiée aux professionnels de santé pour stocker, gérer, partager et présenter des <b>cas cliniques</b> et leurs imageries médicales.<br /><br />Nous avons travaillé à 2 sur toutes les étapes du développement : conception, planification, développement front et back-end. J'ai également pris en charge l'entièreté de la conception et du développement de l'<b>interface utilisateur</b>.<br /><br />Technologies utilisées : <b>Symfony, PHP, MySQL, JavaScript, HTML, CSS</b>."
+        "description": "Dans le cadre de mon travail dans l'entreprise Eticeo, j'ai eu l'occasion de participer au développement de l'application <b>Vioovr</b>. Il s'agit d'une <b>plateforme web</b> dédiée aux professionnels de santé pour stocker, gérer, partager et présenter des <b>cas cliniques</b> et leurs imageries médicales.<br /><br />Nous avons travaillé à 2 sur toutes les étapes du développement : conception, planification, développement front et back-end. J'ai également pris en charge l'entièreté de la conception et du développement de l'<b>interface utilisateur</b>."
+      },
+      "project12": {
+        "title": "Site vitrine Prologin",
+        "descriptionShort": "",
+        "description": "Dans le cadre de mon engagement associatif, j'ai participé à la <b>refonte du site vitrine</b> de l'association <a href=\"https://prologin.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Prologin</a>, qui présente l'association et ses différentes actions.<br /><br />J'ai repris le projet à partir des spécifications existantes, puis conçu et développé le <b>socle technique</b> et l'<b>interface</b>. Le site a ensuite été enrichi et finalisé en collaboration avec d'autres membres de l'association."
       }
     }
   },
@@ -161,7 +166,7 @@
         "title": "Développeuse web Full Stack",
         "company": "Eticeo - Grenoble (38)",
         "startDate": "sept. 2024",
-        "endDate": "now",
+        "endDate": "déc. 2026",
         "description": {
           "1": "Personnalisation graphique et fonctionnelle de plateformes de formation en ligne avant mise en production",
           "2": "Création de fonctionnalités spécifiques via des plugins pour répondre aux besoins du client",
